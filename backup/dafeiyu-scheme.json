@@ -1,0 +1,24 @@
+{
+  "_scheme": "大肥鱼（动态）",
+  "_target": "%LOCALAPPDATA%\\DafeiyuCursors\\Cursors",
+  "_note": "大肥鱼自身方案清单；Restore.bat 还原的是安装前的方案，不是本清单",
+  "files": [
+    "dafeiyu_all.ani",
+    "dafeiyu_appstart.ani",
+    "dafeiyu_arrow.ani",
+    "dafeiyu_cross.cur",
+    "dafeiyu_ew.cur",
+    "dafeiyu_hand.ani",
+    "dafeiyu_help.cur",
+    "dafeiyu_ibeam.ani",
+    "dafeiyu_nesw.ani",
+    "dafeiyu_no.cur",
+    "dafeiyu_ns.ani",
+    "dafeiyu_nwse.ani",
+    "dafeiyu_pen.cur",
+    "dafeiyu_person.ani",
+    "dafeiyu_pin.cur",
+    "dafeiyu_up.ani",
+    "dafeiyu_wait.ani"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "normal": {
+    "file": "dafeiyu_arrow.ani",
+    "hotspot": [
+      4,
+      6
+    ],
+    "frames": 4,
+    "jif": 12
+  },
+  "help": {
+    "file": "dafeiyu_help.cur",
+    "hotspot": [
+      4,
+      6
+    ],
+    "frames": 1,
+    "jif": 10
+  },
+  "appstarting": {
+    "file": "dafeiyu_appstart.ani",
+    "hotspot": [
+      4,
+      6
+    ],
+    "frames": 4,
+    "jif": 11
+  },
+  "wait": {
+    "file": "dafeiyu_wait.ani",
+    "hotspot": [
+      22,
+      23
+    ],
+    "frames": 4,
+    "jif": 9
+  },
+  "crosshair": {
+    "file": "dafeiyu_cross.cur",
+    "hotspot": [
+      24,
+      24
+    ],
+    "frames": 1,
+    "jif": 10
+  },
+  "ibeam": {
+    "file": "dafeiyu_ibeam.ani",
+    "hotspot": [
+      11,
+      22
+    ],
+    "frames": 4,
+    "jif": 14
+  },
+  "pen": {
+    "file": "dafeiyu_pen.cur",
+    "hotspot": [
+      5,
+      44
+    ],
+    "frames": 1,
+    "jif": 10
+  },
+  "no": {
+    "file": "dafeiyu_no.cur",
+    "hotspot": [
+      24,
+      29
+    ],
+    "frames": 1,
+    "jif": 10
+  },
+  "nsize": {
+    "file": "dafeiyu_ns.ani",
+    "hotspot": [
+      24,
+      24
+    ],
+    "frames": 4,
+    "jif": 12
+  },
+  "ewsize": {
+    "file": "dafeiyu_ew.cur",
+    "hotspot": [
+      24,
+      24
+    ],
+    "frames": 1,
+    "jif": 10
+  },
+  "nwse": {
+    "file": "dafeiyu_nwse.ani",
+    "hotspot": [
+      24,
+      24
+    ],
+    "frames": 4,
+    "jif": 14
+  },
+  "nesw": {
+    "file": "dafeiyu_nesw.ani",
+    "hotspot": [
+      24,
+      24
+    ],
+    "frames": 4,
+    "jif": 12
+  },
+  "allscroll": {
+    "file": "dafeiyu_all.ani",
+    "hotspot": [
+      24,
+      24
+    ],
+    "frames": 4,
+    "jif": 14
+  },
+  "uparrow": {
+    "file": "dafeiyu_up.ani",
+    "hotspot": [
+      24,
+      3
+    ],
+    "frames": 4,
+    "jif": 14
+  },
+  "hand": {
+    "file": "dafeiyu_hand.ani",
+    "hotspot": [
+      19,
+      20
+    ],
+    "frames": 4,
+    "jif": 14
+  },
+  "pin": {
+    "file": "dafeiyu_pin.cur",
+    "hotspot": [
+      24,
+      45
+    ],
+    "frames": 1,
+    "jif": 10
+  },
+  "person": {
+    "file": "dafeiyu_person.ani",
+    "hotspot": [
+      24,
+      24
+    ],
+    "frames": 4,
+    "jif": 14
+  }
+}

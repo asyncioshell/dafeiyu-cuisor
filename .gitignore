@@ -1,0 +1,13 @@
+# Windows thumbnail cache
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Backup snapshots with personal paths
+backup/before-install.json
+backup/current-scheme-before-fish.json
